@@ -1,0 +1,332 @@
+[
+  {
+    "name": "PUBG M",
+    "package": "com.tencent.ig",
+    "file": "com_tencent_ig.png"
+  },
+  {
+    "name": "FF",
+    "package": "com.dts.freefireth",
+    "file": "com_dts_freefireth.png"
+  },
+  {
+    "name": "FF MAX",
+    "package": "com.dts.freefiremax",
+    "file": "com_dts_freefiremax.png"
+  },
+  {
+    "name": "COD M",
+    "package": "com.activision.callofduty.shooter",
+    "file": "com_activision_callofduty_shooter.jpg"
+  },
+  {
+    "name": "ROBLOX",
+    "package": "com.roblox.client",
+    "file": "com_roblox_client.png"
+  },
+  {
+    "name": "MC",
+    "package": "com.mojang.minecraftpe",
+    "file": "com_mojang_minecraftpe.png"
+  },
+  {
+    "name": "GENSHIN",
+    "package": "com.miHoYo.GenshinImpact",
+    "file": "com_miHoYo_GenshinImpact.png"
+  },
+  {
+    "name": "HSR",
+    "package": "com.HoYoverse.hkrpgoversea",
+    "file": "com_HoYoverse_hkrpgoversea.png"
+  },
+  {
+    "name": "ZZZ",
+    "package": "com.HoYoverse.Nap",
+    "file": "com_HoYoverse_Nap.png"
+  },
+  {
+    "name": "WUWA",
+    "package": "com.kurogame.wutheringwaves.global",
+    "file": "com_kurogame_wutheringwaves_global.jpg"
+  },
+  {
+    "name": "COC",
+    "package": "com.supercell.clashofclans",
+    "file": "com_supercell_clashofclans.png"
+  },
+  {
+    "name": "CR",
+    "package": "com.supercell.clashroyale",
+    "file": "com_supercell_clashroyale.png"
+  },
+  {
+    "name": "BS",
+    "package": "com.supercell.brawlstars",
+    "file": "com_supercell_brawlstars.png"
+  },
+  {
+    "name": "FC M",
+    "package": "com.ea.gp.fifamobile",
+    "file": "com_ea_gp_fifamobile.png"
+  },
+  {
+    "name": "8 BALL",
+    "package": "com.miniclip.eightballpool",
+    "file": "com_miniclip_eightballpool.png"
+  },
+  {
+    "name": "SUBWAY",
+    "package": "com.kiloo.subwaysurf",
+    "file": "com_kiloo_subwaysurf.png"
+  },
+  {
+    "name": "CANDY",
+    "package": "com.king.candycrushsaga",
+    "file": "com_king_candycrushsaga.png"
+  },
+  {
+    "name": "AMONG US",
+    "package": "com.innersloth.spacemafia",
+    "file": "com_innersloth_spacemafia.jpg"
+  },
+  {
+    "name": "STUMBLE",
+    "package": "com.kitkagames.fallbuddies",
+    "file": "com_kitkagames_fallbuddies.png"
+  },
+  {
+    "name": "POKEMON",
+    "package": "com.nianticlabs.pokemongo",
+    "file": "com_nianticlabs_pokemongo.png"
+  },
+  {
+    "name": "WR",
+    "package": "com.riotgames.league.wildrift",
+    "file": "com_riotgames_league_wildrift.jpg"
+  },
+  {
+    "name": "TFT",
+    "package": "com.riotgames.league.teamfighttactics",
+    "file": "com_riotgames_league_teamfighttactics.png"
+  },
+  {
+    "name": "HOK",
+    "package": "com.levelinfinite.sgameGlobal",
+    "file": "com_levelinfinite_sgameGlobal.png"
+  },
+  {
+    "name": "ASPHALT",
+    "package": "com.gameloft.android.ANMP.GloftA9HM",
+    "file": "com_gameloft_android_ANMP_GloftA9HM.png"
+  },
+  {
+    "name": "ROK",
+    "package": "com.lilithgame.roc.gp",
+    "file": "com_lilithgame_roc_gp.png"
+  },
+  {
+    "name": "WOS",
+    "package": "com.gof.global",
+    "file": "com_gof_global.png"
+  },
+  {
+    "name": "LAST WAR",
+    "package": "com.fun.lastwar.gp",
+    "file": "com_fun_lastwar_gp.jpg"
+  },
+  {
+    "name": "MONOPOLY",
+    "package": "com.scopely.monopolygo",
+    "file": "com_scopely_monopolygo.png"
+  },
+  {
+    "name": "ROYAL",
+    "package": "com.dreamgames.royalmatch",
+    "file": "com_dreamgames_royalmatch.png"
+  },
+  {
+    "name": "GARDEN",
+    "package": "com.playrix.gardenscapes",
+    "file": "com_playrix_gardenscapes.png"
+  },
+  {
+    "name": "HOME",
+    "package": "com.playrix.homescapes",
+    "file": "com_playrix_homescapes.png"
+  },
+  {
+    "name": "LUDO",
+    "package": "com.ludo.king",
+    "file": "com_ludo_king.png"
+  },
+  {
+    "name": "MLBB",
+    "package": "com.mobile.legends",
+    "file": "com_mobile_legends.png"
+  },
+  {
+    "name": "eFOOTBALL",
+    "package": "jp.konami.pesam",
+    "file": "jp_konami_pesam.png"
+  },
+  {
+    "name": "PKMN U",
+    "package": "jp.pokemon.pokemonunite",
+    "file": "jp_pokemon_pokemonunite.png"
+  },
+  {
+    "name": "AOV",
+    "package": "com.ngame.allstar.eu",
+    "file": "com_ngame_allstar_eu.png"
+  },
+  {
+    "name": "Delta Force",
+    "package": "com.proxima.dfm",
+    "file": "new_com_proxima_dfm.png"
+  },
+  {
+    "name": "Arena Breakout",
+    "package": "com.proximabeta.mf.uamo",
+    "file": "new_com_proximabeta_mf_uamo.png"
+  },
+  {
+    "name": "Blood Strike",
+    "package": "com.netease.newspike",
+    "file": "new_com_netease_newspike.png"
+  },
+  {
+    "name": "Standoff 2",
+    "package": "com.axlebolt.standoff2",
+    "file": "new_com_axlebolt_standoff2.png"
+  },
+  {
+    "name": "Critical Ops",
+    "package": "com.criticalforceentertainment.criticalops",
+    "file": "new_com_criticalforceentertainment_criticalops.png"
+  },
+  {
+    "name": "Shadow Fight 4",
+    "package": "com.nekki.shadowfightarena",
+    "file": "new_com_nekki_shadowfightarena.png"
+  },
+  {
+    "name": "Dream League Soccer",
+    "package": "com.firsttouchgames.dls7",
+    "file": "new_com_firsttouchgames_dls7.png"
+  },
+  {
+    "name": "Need for Speed No Limits",
+    "package": "com.ea.game.nfs14_row",
+    "file": "new_com_ea_game_nfs14_row.png"
+  },
+  {
+    "name": "Asphalt 8",
+    "package": "com.gameloft.android.ANMP.GloftA8HM",
+    "file": "new_com_gameloft_android_anmp_glofta8hm.png"
+  },
+  {
+    "name": "Hill Climb Racing 2",
+    "package": "com.fingersoft.hcr2",
+    "file": "new_com_fingersoft_hcr2.png"
+  },
+  {
+    "name": "CarX Street",
+    "package": "com.carxtech.sr",
+    "file": "new_com_carxtech_sr.png"
+  },
+  {
+    "name": "CSR Racing 2",
+    "package": "com.naturalmotion.customstreetracer2",
+    "file": "new_com_naturalmotion_customstreetracer2.png"
+  },
+  {
+    "name": "Boom Beach",
+    "package": "com.supercell.boombeach",
+    "file": "new_com_supercell_boombeach.png"
+  },
+  {
+    "name": "Hay Day",
+    "package": "com.supercell.hayday",
+    "file": "new_com_supercell_hayday.png"
+  },
+  {
+    "name": "Plants vs. Zombies 2",
+    "package": "com.ea.game.pvz2_row",
+    "file": "new_com_ea_game_pvz2_row.png"
+  },
+  {
+    "name": "Lords Mobile",
+    "package": "com.igg.android.lordsmobile",
+    "file": "new_com_igg_android_lordsmobile.png"
+  },
+  {
+    "name": "Top War",
+    "package": "com.topwar.gp",
+    "file": "new_com_topwar_gp.jpg"
+  },
+  {
+    "name": "Call of Dragons",
+    "package": "com.farlightgames.samo.gp",
+    "file": "new_com_farlightgames_samo_gp.jpg"
+  },
+  {
+    "name": "AFK Journey",
+    "package": "com.farlightgames.igame.gp",
+    "file": "new_com_farlightgames_igame_gp.png"
+  },
+  {
+    "name": "Identity V",
+    "package": "com.netease.idv.googleplay",
+    "file": "new_com_netease_idv_googleplay.jpg"
+  },
+  {
+    "name": "LifeAfter",
+    "package": "com.netease.mrzhna",
+    "file": "new_com_netease_mrzhna.png"
+  },
+  {
+    "name": "PUBG: New State",
+    "package": "com.pubg.newstate",
+    "file": "new_com_pubg_newstate.png"
+  },
+  {
+    "name": "Toon Blast",
+    "package": "net.peakgames.toonblast",
+    "file": "new_net_peakgames_toonblast.png"
+  },
+  {
+    "name": "Pou",
+    "package": "me.pou.app",
+    "file": "new_me_pou_app.png"
+  },
+  {
+    "name": "My Talking Tom 2",
+    "package": "com.outfit7.mytalkingtom2",
+    "file": "new_com_outfit7_mytalkingtom2.png"
+  },
+  {
+    "name": "My Talking Tom Friends",
+    "package": "com.outfit7.mytalkingtomfriends",
+    "file": "new_com_outfit7_mytalkingtomfriends.png"
+  },
+  {
+    "name": "Tiles Hop",
+    "package": "com.amanotes.beathopper",
+    "file": "new_com_amanotes_beathopper.png"
+  },
+  {
+    "name": "Magic Tiles 3",
+    "package": "com.youmusic.magictiles",
+    "file": "new_com_youmusic_magictiles.png"
+  },
+  {
+    "name": "Angry Birds 2",
+    "package": "com.rovio.baba",
+    "file": "new_com_rovio_baba.png"
+  },
+  {
+    "name": "Temple Run 2",
+    "package": "com.imangi.templerun2",
+    "file": "new_com_imangi_templerun2.png"
+  }
+]

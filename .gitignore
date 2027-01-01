@@ -44,3 +44,6 @@ next-env.d.ts
 /vortex-*.html
 /vortex-start.log
 /vortex-start.pid
+/dist/
+.vinext/
+.cloudflare/

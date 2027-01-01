@@ -1,26 +1,481 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Theme preset styles: these override CSS variables based on the selected data-theme-preset */
+@import "../styles/presets/brutalist.css";
+@import "../styles/presets/soft-pop.css";
+@import "../styles/presets/tangerine.css";
+
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Default theme styles (used when no data-theme-preset is set or when 'default' is selected).
+These serve as the fallback; there is no separate default.css file. */
+:root {
+  --radius: 0.625rem;
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* fonts */
+  --font-sans: var(--font-geist);
+  --font-mono: var(--font-geist-mono);
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+  html {
+    @apply font-sans;
+  }
+
+  html[lang="ar"] body {
+    font-family: var(--font-sans), var(--font-zain), system-ui, sans-serif;
   }
 }
 
-body {
-  background: var(--background);
+@layer utilities {
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-2xs {
+    box-shadow: var(--shadow-2xs);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-xs {
+    box-shadow: var(--shadow-xs);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-sm {
+    box-shadow: var(--shadow-sm);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow {
+    box-shadow: var(--shadow);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-md {
+    box-shadow: var(--shadow-md);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-lg {
+    box-shadow: var(--shadow-lg);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-xl {
+    box-shadow: var(--shadow-xl);
+  }
+
+  [data-theme-preset]:not([data-theme-preset="default"]) .shadow-2xl {
+    box-shadow: var(--shadow-2xl);
+  }
+
+  html[data-font="inter"] body {
+    --font-sans: var(--font-inter);
+  }
+  html[data-font="notoSans"] body {
+    --font-sans: var(--font-noto-sans);
+  }
+  html[data-font="nunitoSans"] body {
+    --font-sans: var(--font-nunito-sans);
+  }
+  html[data-font="figtree"] body {
+    --font-sans: var(--font-figtree);
+  }
+  html[data-font="roboto"] body {
+    --font-sans: var(--font-roboto);
+  }
+  html[data-font="geist"] body {
+    --font-sans: var(--font-geist);
+  }
+  html[data-font="notoArabic"] body {
+    --font-sans: var(--font-noto-arabic);
+  }
+  html[data-font="zain"] body {
+    --font-sans: var(--font-zain);
+  }
+  html[data-font="raleway"] body {
+    --font-sans: var(--font-raleway);
+  }
+  html[data-font="dmSans"] body {
+    --font-sans: var(--font-dm-sans);
+  }
+  html[data-font="publicSans"] body {
+    --font-sans: var(--font-public-sans);
+  }
+  html[data-font="outfit"] body {
+    --font-sans: var(--font-outfit);
+  }
+  html[data-font="geistMono"] body {
+    --font-sans: var(--font-geist-mono);
+  }
+  html[data-font="interTight"] body {
+    --font-sans: var(--font-inter-tight);
+  }
+  html[data-font="jetBrainsMono"] body {
+    --font-sans: var(--font-jetbrains-mono);
+  }
+  html[data-font="geistSerif"] body {
+    --font-sans: var(--font-geist-serif);
+  }
+  html[data-font="notoSerif"] body {
+    --font-sans: var(--font-noto-serif);
+  }
+  html[data-font="robotoSlab"] body {
+    --font-sans: var(--font-roboto-slab);
+  }
+  html[data-font="merriweather"] body {
+    --font-sans: var(--font-merriweather);
+  }
+  html[data-font="lora"] body {
+    --font-sans: var(--font-lora);
+  }
+  html[data-font="playfairDisplay"] body {
+    --font-sans: var(--font-playfair-display);
+  }
+}
+
+html {
+  overscroll-behavior-x: auto;
+  overscroll-behavior-y: none;
+}
+
+.disable-transitions * {
+  transition: none !important;
+}
+
+[data-print-root] {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: Letter;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+
+  body > *:not([data-print-root]) {
+    display: none !important;
+  }
+
+  [data-print-root] {
+    display: block !important;
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    background: white !important;
+  }
+
+  [data-print-root] [data-print-paper] {
+    width: 8.5in !important;
+    height: 11in !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+  [data-print-root] [data-print-paper],
+  [data-print-root] [data-print-paper] * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+
+
+/* VORTEX dashboard layout preferences */
+html[data-page-layout="centered"] [data-vortex-dashboard-main] {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+html[data-page-layout="fullWidth"] [data-vortex-dashboard-main] {
+  width: 100%;
+  max-width: none;
+}
+html[data-navbar-behavior="scroll"] [data-vortex-dashboard-header] {
+  position: relative;
+  top: auto;
+}
+
+/* VORTEX letter-edge sparks */
+.vortex-wordmark{display:inline-flex;align-items:center;gap:0;white-space:nowrap;font-size:1.125rem;line-height:1.5;font-weight:800;letter-spacing:.045em}
+.vortex-spark-letter{display:inline-block;color:inherit}
+
+
+
+.vortex-header-logo{position:relative;display:inline-flex;align-items:center;gap:0;flex:0 0 auto;white-space:nowrap;margin-left:-4px;padding:2px 5px;height:36px;box-sizing:border-box;direction:ltr;unicode-bidi:isolate;font-size:clamp(1.05rem,1.3rem,1.3rem);line-height:1.2;font-weight:850;letter-spacing:.045em;color:var(--foreground)}
+.vortex-wordmark{display:inline-flex;align-items:center;gap:0;white-space:nowrap;direction:ltr;unicode-bidi:isolate;font-size:1.125rem;line-height:1.5;font-weight:850;letter-spacing:.045em;color:var(--foreground)}
+
+/* Preserve fixed and sticky layout while using soft glass edges */
+[data-vortex-dashboard-header] { position: sticky; }
+[data-slot="sidebar-inner"] { border-radius: 16px; }
+
+/* VORTEX unified glass edges */
+.vortex-glass-card,
+[data-slot="card"],
+[data-slot="sidebar-inner"] {
+  position: relative;
+  isolation: isolate;
+  border-color: transparent !important;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--foreground) 5%, transparent),
+              0 1px 2px rgb(0 0 0 / 3%);
+}
+.vortex-glass-card::after,
+[data-slot="card"]::after,
+[data-slot="sidebar-inner"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--primary) 20%, transparent),
+    color-mix(in srgb, var(--foreground) 5%, transparent) 48%,
+    color-mix(in srgb, var(--primary) 12%, transparent)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* VORTEX navbar: smooth premium glass corners */
+header[data-vortex-dashboard-header].vortex-glass-card {
+  border-radius: 0 0 24px 24px !important;
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom-color: transparent !important;
+  box-shadow:
+    inset 0 -1px 0 color-mix(in srgb, var(--primary) 35%, transparent),
+    0 2px 5px rgb(0 0 0 / 5%);
+}
+header[data-vortex-dashboard-header].vortex-glass-card::after {
+  border-radius: inherit !important;
+  padding: 1.5px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--primary) 65%, white),
+    color-mix(in srgb, var(--foreground) 12%, transparent) 35%,
+    color-mix(in srgb, var(--primary) 30%, transparent) 65%,
+    color-mix(in srgb, var(--primary) 65%, white)
+  );
+}
+
+
+/* VORTEX NAVBAR INDIVIDUAL GLASS CONTROLS */
+[data-vortex-dashboard-header] .vortex-glass-control {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid color-mix(in srgb, var(--foreground) 9%, transparent);
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--background) 48%, transparent);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, white 12%, transparent),
+    0 1px 3px rgb(0 0 0 / 5%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+[data-vortex-dashboard-header] .vortex-glass-control:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--primary) 9%, var(--background) 58%);
+  border-color: color-mix(in srgb, var(--primary) 32%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 16%, transparent), 0 2px 6px rgb(0 0 0 / 7%);
+}
+[data-vortex-dashboard-header] .vortex-glass-control:active:not(:disabled) {
+  background: color-mix(in srgb, var(--primary) 14%, var(--background) 58%);
+}
+[data-vortex-dashboard-header] .vortex-glass-control:disabled {
+  opacity: .55;
+}
+[data-vortex-dashboard-header] .vortex-glass-brand {
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--background) 38%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 12%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-vortex-dashboard-header] .vortex-glass-control {
+    transition: none;
+  }
+}
+
+/* VORTEX glass finish — refined lower outer edge only */
+.vortex-glass-image-bottom-edge {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 2;
+  height: 1.5px;
+  pointer-events: none;
+  border-radius: 0 0 16px 16px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, #000 32%, transparent) 0%,
+    color-mix(in srgb, white 58%, transparent) 24%,
+    color-mix(in srgb, white 76%, transparent) 50%,
+    color-mix(in srgb, white 48%, transparent) 76%,
+    color-mix(in srgb, #000 32%, transparent) 100%
+  );
+  box-shadow:
+    0 0 2px color-mix(in srgb, white 18%, transparent),
+    0 1px 2px color-mix(in srgb, black 18%, transparent);
+}
+
+.dark .vortex-glass-image-bottom-edge {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, white 30%, transparent) 0%,
+    color-mix(in srgb, white 62%, transparent) 24%,
+    color-mix(in srgb, white 82%, transparent) 50%,
+    color-mix(in srgb, white 62%, transparent) 76%,
+    color-mix(in srgb, white 30%, transparent) 100%
+  );
+  box-shadow:
+    0 0 3px color-mix(in srgb, white 28%, transparent),
+    0 1px 2px color-mix(in srgb, black 22%, transparent);
+}
+
+/* VORTEX sidebar drag-to-select glass feedback */
+[data-slot="sidebar-menu-button"][data-drag-preview="true"] {
+  position: relative;
+  isolation: isolate;
+  background: color-mix(in srgb, var(--sidebar-accent) 88%, white 12%) !important;
+  color: var(--sidebar-accent-foreground);
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(1.18);
+  backdrop-filter: blur(12px) saturate(1.18);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 22%, transparent),
+    0 3px 12px color-mix(in srgb, var(--foreground) 8%, transparent);
+  transform: translateZ(0) scale(.985);
+  transition: background 150ms ease, box-shadow 150ms ease, transform 150ms ease, border-color 150ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="sidebar-menu-button"][data-drag-preview="true"] { transition: none; }
+}
+
+/* Allow direct touch-drag between sidebar navigation links */
+[data-slot="sidebar-menu-button"]:is(a[href]) {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
